@@ -1,0 +1,20 @@
+[
+  {
+    "nombre": "Angular",
+    "descripcion": "Framework para aplicaciones web modernas.",
+    "icono": "bi-angular",
+    "color": "text-danger"
+  },
+  {
+    "nombre": "TypeScript",
+    "descripcion": "Lenguaje robusto basado en JavaScript.",
+    "icono": "bi-filetype-ts",
+    "color": "text-primary"
+  },
+  {
+    "nombre": "Bootstrap",
+    "descripcion": "Librería para diseño responsivo y rápido.",
+    "icono": "bi-bootstrap",
+    "color": "text-purple"
+  }
+]

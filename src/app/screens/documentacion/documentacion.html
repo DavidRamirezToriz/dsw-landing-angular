@@ -1,0 +1,62 @@
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top py-3">
+  <div class="container d-flex justify-content-between align-items-center">
+    <span class="navbar-brand fw-bold text-dark text-uppercase">Desarrollo de Sitios Web</span>
+    <div class="nav-links">
+      <a class="nav-link d-inline px-3 text-secondary text-decoration-none" routerLink="/home" routerLinkActive="active">Home</a>
+      <a class="nav-link d-inline px-3 text-secondary text-decoration-none" routerLink="/perfil" routerLinkActive="active">Perfil</a>
+      <a class="nav-link d-inline px-3 fw-bold text-primary text-decoration-none" routerLink="/documentacion" routerLinkActive="active">Docs</a>
+    </div>
+  </div>
+</nav>
+
+<div class="container py-5">
+  <div class="text-center mb-5 mt-4">
+    <h1 class="display-4 fw-bold mb-3">Documentación</h1>
+    <p class="text-muted fs-5 mb-4">Recursos técnicos y herramientas oficiales para el desarrollo con Angular.</p>
+
+    <div class="p-4 bg-light rounded-4 border border-primary-subtle d-inline-block shadow-sm">
+      <p class="mb-3 fw-medium">Consulta la guía oficial aquí:</p>
+      <a href="https://angular.dev/" target="_blank" class="btn btn-primary rounded-pill px-5 shadow-sm">
+        <i class="bi bi-box-arrow-up-right me-2"></i>Ir a Angular.dev
+      </a>
+    </div>
+  </div>
+
+  <div id="docsCarousel" class="carousel slide shadow-lg rounded-5 overflow-hidden" data-bs-ride="carousel">
+
+    <div class="carousel-indicators">
+      <button *ngFor="let slide of slides(); let i = index" type="button"
+              data-bs-target="#docsCarousel" [attr.data-bs-slide-to]="i"
+              [class.active]="i === 0" aria-current="true"></button>
+    </div>
+
+    <div class="carousel-inner">
+      <div class="carousel-item" *ngFor="let slide of slides(); let i = index" [class.active]="i === 0">
+        <div class="d-flex align-items-center justify-content-center bg-dark" style="height: 500px;">
+          <img [src]="slide.img" class="d-block"
+               [alt]="slide.titulo"
+               style="max-height: 280px; width: auto; object-fit: contain; filter: drop-shadow(0 0 10px rgba(255,255,255,0.3));">
+        </div>
+
+        <div class="carousel-caption d-none d-md-block bg-black bg-opacity-50 rounded-4 px-4 py-3 mb-4 mx-auto" style="max-width: 70%;">
+          <h2 class="display-6 fw-bold text-white mb-1">{{ slide.titulo }}</h2>
+          <p class="fs-5 text-white-50 mb-0">{{ slide.desc }}</p>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#docsCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#docsCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Siguiente</span>
+    </button>
+  </div>
+
+  <footer class="text-center mt-5 pt-5 text-muted border-top">
+    <p class="small mb-1">BUAP – FCC | Desarrollo de Sitios Web</p>
+    <p class="small">M.C. Luis Yael Méndez Sánchez © Primavera 2026</p>
+  </footer>
+</div>

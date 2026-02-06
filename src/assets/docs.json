@@ -1,0 +1,17 @@
+[
+  {
+    "titulo": "NodeJS",
+    "desc": "Entorno de ejecución para JavaScript en el servidor.",
+    "img": "assets/images/Node.js_logo.png"
+  },
+  {
+    "titulo": "TypeScript",
+    "desc": "Lenguaje de programación basado en JavaScript con tipado fuerte.",
+    "img": "assets/images/Typescript_logo.png"
+  },
+  {
+    "titulo": "Angular",
+    "desc": "Framework para el desarrollo de aplicaciones web escalables.",
+    "img": "assets/images/angular_logo.png"
+  }
+]

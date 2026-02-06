@@ -1,0 +1,20 @@
+[
+  {
+    "titulo": "Home",
+    "descripcion": "Sección principal del sitio.",
+    "imagen": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200",
+    "icono": "bi-house"
+  },
+  {
+    "titulo": "Perfil",
+    "descripcion": "Datos del desarrollador.",
+    "imagen": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1200",
+    "icono": "bi-person"
+  },
+  {
+    "titulo": "Documentación",
+    "descripcion": "Guía técnica del proyecto.",
+    "imagen": "https://images.unsplash.com/photo-1454165833767-027ffea9e77b?q=80&w=1200",
+    "icono": "bi-file-earmark"
+  }
+]
